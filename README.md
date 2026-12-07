@@ -109,22 +109,22 @@
     <td align="center" width="180">
       <b>강유민</b><br />
       <sub>Editor 개발</sub><br />
-      <a href="">Portfolio</a> · <a href="">GitHub</a>
+      <a href="">Portfolio</a> · <a href="https://github.com/yumin-beep">GitHub</a>
     </td>
     <td align="center" width="180">
       <b>박채준</b><br />
       <sub>Runtime 개발</sub><br />
-      <a href="">Portfolio</a> · <a href="">GitHub</a>
+      <a href="">Portfolio</a> · <a href="https://github.com/qkrcowns">GitHub</a>
     </td>
     <td align="center" width="180">
       <b>이현준</b><br />
       <sub>Widget 개발</sub><br />
-      <a href="">Portfolio</a> · <a href="">GitHub</a>
+      <a href="">Portfolio</a> · <a href="https://github.com/Dev-Neulbo">GitHub</a>
     </td>
     <td align="center" width="180">
       <b>우서혜</b><br />
       <sub>UI Design</sub><br />
-      <a href="">Portfolio</a> · <a href="">GitHub</a>
+      <a href="">Portfolio</a> · <a href="https://github.com/woojuin326">GitHub</a>
     </td>
   </tr>
 </table>
