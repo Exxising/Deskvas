@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- 로고: <img src="./images/logo.png" width="128" alt="Deskvas" /> -->
+<img src="./images/logo.png" width="128" alt="Deskvas" />
 
 # Deskvas
 
